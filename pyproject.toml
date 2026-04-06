@@ -4,6 +4,7 @@ version = "0.2.0"
 description = "Pre-commit hook to detect and auto-fix quoted values in env files for Kubernetes deployments"
 readme = "README.md"
 requires-python = ">=3.12"
+license = "MIT"
 dependencies = []
 
 [project.scripts]

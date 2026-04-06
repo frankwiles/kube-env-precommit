@@ -1,0 +1,9 @@
+- id: check-env-files
+  name: Check env files for quoted values
+  description: Detects and auto-fixes quoted values in env files (e.g., VAR="value" -> VAR=value)
+  entry: check-env
+  language: python
+  types: [text]
+  pass_filenames: true
+  require_serial: false
+  additional_dependencies: []
